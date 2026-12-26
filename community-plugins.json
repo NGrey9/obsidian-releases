@@ -85468,5 +85468,12 @@
     "author": "Cris Lottz",
     "description": "Draw your vault as a 3D galaxy, a brain or a synoptic chart: every note placed by its parent links, with a review of the weak spots in your hierarchy. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crislottz/vaultscapes"
+  },
+  {
+    "id": "vaultshield-redactor",
+    "name": "VaultShield Redactor",
+    "author": "Nguyen Thanh Nhan (VeriStack Studio)",
+    "description": "Local-first secret, PII, and AI-prompt redaction guard for notes before Git sync, publishing, or LLM sharing.",
+    "repo": "NGrey9/obsidian-vaultshield"
   }
 ]
